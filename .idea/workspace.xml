@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="88ba3a2f-4fae-4a36-b4a6-1a9dd30067fb" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/db-design.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/auth/auth.controller.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/auth/auth.repository.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/auth/auth.route.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/auth/auth.service.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/massage/massage.controller.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/massage/massage.repository.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/massage/massage.route.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/massage/massage.service.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/users/user.controller.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/users/user.repository.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/users/user.route.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/users/user.service.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/common/db/connection.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/common/db/massage.model.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/common/db/otp.model.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/common/db/user.model.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/common/email/nodemailer.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/common/email/otp.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/common/utils/time.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/server.js" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.99366741595583E-8" />
+      <entry key="MS500" value="0.0288357028954312" />
+      <entry key="S2" value="0.4120810424766203" />
+      <entry key="S5" value="0.7014440799573555" />
+      <entry key="S10" value="0.8375225847446477" />
+      <entry key="S30" value="0.9426131849267245" />
+      <entry key="S60" value="0.9747060075484499" />
+      <entry key="M2" value="1.1481857944726443" />
+      <entry key="M5" value="3.1327286518125903" />
+      <entry key="M10" value="7.809733594703361" />
+      <entry key="M15" value="11.94759501345863" />
+      <entry key="M30" value="19.86476149054758" />
+      <entry key="H1" value="27.517862546983437" />
+      <entry key="H2" value="35.61241543010393" />
+      <entry key="H4" value="43.36456574520226" />
+      <entry key="D1" value="54.11748115670011" />
+      <entry key="W1" value="56.56960262526997" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0000000000000187" />
+      <entry key="S60" value="1.0000001923919108" />
+      <entry key="M2" value="1.0007165885502831" />
+      <entry key="M5" value="1.1161421682155301" />
+      <entry key="M10" value="1.742483591194319" />
+      <entry key="M15" value="2.4434032105186914" />
+      <entry key="M30" value="3.9176917458075904" />
+      <entry key="H1" value="5.5886339445697715" />
+      <entry key="H2" value="7.859335862622055" />
+      <entry key="H4" value="10.340079974845393" />
+      <entry key="D1" value="13.996386362684209" />
+      <entry key="W1" value="14.849690444622903" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="4.8220294913536235E-5" />
+      <entry key="MS500" value="0.13707358219313848" />
+      <entry key="S2" value="0.7076310690444539" />
+      <entry key="S5" value="1.216660202303929" />
+      <entry key="S10" value="1.535416227811914" />
+      <entry key="S30" value="1.8246903093113045" />
+      <entry key="S60" value="1.9132403319491014" />
+      <entry key="M2" value="2.115363275157037" />
+      <entry key="M5" value="4.2137163874058885" />
+      <entry key="M10" value="9.498801357337872" />
+      <entry key="M15" value="14.33339569594986" />
+      <entry key="M30" value="23.733597764845136" />
+      <entry key="H1" value="33.07368490467043" />
+      <entry key="H2" value="43.4519720366269" />
+      <entry key="H4" value="53.69344203272412" />
+      <entry key="D1" value="68.11173145859188" />
+      <entry key="W1" value="71.41897961901957" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 7,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3Mpq5umF72tD93dhpo9pixckMBh" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "javascript.preferred.runtime.type.id": "node",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "D:/js/saraha 1",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-WS-262.9437.145" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="88ba3a2f-4fae-4a36-b4a6-1a9dd30067fb" name="Changes" comment="" />
+      <created>1796057678712</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796057678712</updated>
+      <workItem from="1796057679227" duration="8498000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="com.intellij.fileTypeFactory" implementationName=".env" />
+  </component>
+</project>
